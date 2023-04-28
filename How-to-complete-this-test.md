@@ -14,7 +14,7 @@ This is what we'd expect.  Your task is to write code so these tests do not fail
 
 ## 4. Implement the missing logic in the `ContainerNumber` class.
 Remember: only write the code you need to make tests pass.<br />
-If you need help with the technical details of what you are implementing you can find them here.
+If you need help with the technical details of what you are implementing you can find them [here](https://en.wikipedia.org/wiki/ISO_6346).
 
 ![image](https://user-images.githubusercontent.com/39923992/235172539-4bd669c3-1e20-4807-9017-d54bf7b83022.png)
 
