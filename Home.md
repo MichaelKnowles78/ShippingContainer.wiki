@@ -4,4 +4,4 @@ This repository is for testing your ability to apply **TDD** principles.  Severa
 
 Here are the instructions for [completing the test](https://github.com/MichaelKnowles78/ShippingContainer/wiki/How-to-complete-this-test).
 
-Here are some technical details about what the tests are testing.
+Here are some [technical details](https://en.wikipedia.org/wiki/ISO_6346) about what you need to implement.
